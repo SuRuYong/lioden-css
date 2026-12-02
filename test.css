@@ -7,6 +7,8 @@ Please do NOT remove this credit, unless your coding becomes unrecognizable from
 
 /* HEAVILY EDITED BY BAKAKONEKO (#513777): new codes, fixed things, personal comms */
 
+/* DAWN — зимний рассвет: ледяной голубовато-серый, пыльная роза, сливочный и золото */
+
 /* Загрузка шрифта */
 
 @import url('https://fonts.googleapis.com/css2?family=Metamorphous&display=swap');
@@ -14,21 +16,21 @@ Please do NOT remove this credit, unless your coding becomes unrecognizable from
 /* Фон и весь текст не считая шапки, название логова */
 
 body {
-	background: url('https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExd215bmdhc2tjZXhwNjBzNTUyN2w3b3lrcW00YjY4eXgxb2pseDBwbiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/MpzKP0xNfEC093EZkO/giphy.gif') center center fixed;
+	background: radial-gradient(ellipse at 50% 12%, rgba(239, 199, 166, 0.42) 0%, transparent 42%), linear-gradient(180deg, #657b91 0%, #a7aab5 38%, #d8c4c3 68%, #e9e1dc 100%) fixed;
 	background-size: cover;
         height: 100%;
         width: 100%;
         background-repeat: no-repeat;
 	font-family: "Metamorphous", serif;
-        color: #fae1f6;
-	text-shadow: #664575 1px 0px 8px !important;
+        color: #f5eee9;
+	text-shadow: #536477 1px 0px 8px !important;
 }
 
 /* Основа */
 
 .container.main {
-	background: rgba(179, 99, 191, 0.05);
-	border: 0px solid #7f657d;
+	background: rgba(116, 139, 158, 0.06);
+	border: 0px solid #718394;
 	box-shadow: none;
 	border-radius: 0px
 }
@@ -41,10 +43,10 @@ body {
 /* Шапка */
 
 .topbar {
-	background: rgb(184, 99, 191);
-background: linear-gradient(0deg, rgba(144, 98, 156, 0.5) 0%, rgba(118, 13, 120, 0.7) 100%);
+	background: rgb(190, 145, 119);
+background: linear-gradient(0deg, rgba(111, 137, 157, 0.58) 0%, rgba(177, 116, 108, 0.68) 100%);
 	border-top: none;
-	color: #ede6f0;
+	color: #fff5e9;
         font-family: "Comic Neue", cursive;
 text-shadow: 1px 2px 2px black;
 	border-radius: 5px;
@@ -55,20 +57,20 @@ text-shadow: 1px 2px 2px black;
 }
 
 .container.topbar .welcomeback a {
-    color: #b399ba !important;
+    color: #d8b9a9 !important;
 }
 ul.toplinks a { 
-color: #ddcae0 !important;
+color: #f0e4dc !important;
 }
 ul.toplinks a:hover { 
-color: #bba3c9 !important; }
+color: #dfb9a9 !important; }
 
 /* Навигация */
 
 .navbar {
-	background: rgba(145, 112, 161,0.8) !important;
+	background: rgba(100, 124, 145, 0.86) !important;
 	border-bottom: none;
-	color: #ccbad4;
+	color: #e4d9d6;
         font-family: "Almendra", serif;
 text-shadow: 1px 2px 2px black;
 	border-radius: 5px;
@@ -76,7 +78,7 @@ text-shadow: 1px 2px 2px black;
 
 /* Плавный переход для всех ссылок */
 .navbar li a {
-    color: #ccbad4 !important;
+    color: #e4d9d6 !important;
     transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1); /* spring effect */
     display: inline-block; /* важно для transform */
 }
@@ -99,7 +101,7 @@ background: linear-gradient(0deg, rgba(105, 46, 120, 1) 0%, rgba(107, 36, 150, 0
 }
 
 .breadcrumb .active {
-	color: #ccbad4
+	color: #e4d9d6
 }
 
 @media only screen and (max-width: 1199px) and (min-width: 992px)  {
@@ -123,61 +125,61 @@ background: linear-gradient(0deg, rgba(105, 46, 120, 1) 0%, rgba(107, 36, 150, 0
 /* Кнопка Закладки */
 
 input.floatright {
-	background: rgba(123, 70, 148, 0.8) !important;
+	background: rgba(105, 128, 148, 0.88) !important;
         border: 0px solid #704882 !important;
 	border-radius: 5px;
-	color: #ddcae0 !important;
+	color: #f0e4dc !important;
 	   transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1); /* spring effect */
     display: inline-block; /* важно для transform */
 }
 input.floatright:hover { 
-background: rgba(123, 70, 148, 0.8) !important;
+background: rgba(105, 128, 148, 0.88) !important;
         border: 0px solid #704882 !important;
 	border-radius: 5px;
-	color: #bba3c9 !important; 
-        text-shadow: 1px 1px 2px #936fa1 !important;
+	color: #dfb9a9 !important; 
+        text-shadow: 1px 1px 2px #bd9285 !important;
 	 transform: scale(1.15);         /* увеличиваем текст на 15% */
  }
 
 /* SWITCH ACCOUNT BUTTON */
 
 button.button {
-	background: rgba(123, 70, 148, 0.8) !important;
+	background: rgba(105, 128, 148, 0.88) !important;
         border: 0px solid #704882 !important;
 	border-radius: 5px;
-        color: #ddcae0 !important; 
+        color: #f0e4dc !important; 
 	text-shadow: 1px 1px 0px #605d79 !important;
 	   transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1); /* spring effect */
     display: inline-block; /* важно для transform */
 }
 
 button.button:hover {
-	background: rgba(123, 70, 148, 0.8) !important;
+	background: rgba(105, 128, 148, 0.88) !important;
         border: 0px solid #704882 !important;
 	border-radius: 5px;
-        color: #e1cceb !important; 
-        text-shadow: 1px 1px 2px #936fa1 !important;
+        color: #f2e7e2 !important; 
+        text-shadow: 1px 1px 2px #bd9285 !important;
 	transform: scale(1.15);         /* увеличиваем текст на 15% */
 }
 
 /* BUG BOX BUTTON */
 
 a.btn.btn-default.button {
-	background: rgba(123, 70, 148, 0.8) !important;
+	background: rgba(105, 128, 148, 0.88) !important;
         border: 0px solid #704882 !important;
 	border-radius: 5px;
-        color: #ddcae0 !important; 
+        color: #f0e4dc !important; 
 	text-shadow: 1px 1px 0px #605d79 !important;
 	   transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1); /* spring effect */
     display: inline-block; /* важно для transform */
 }
 
 a.btn.btn-default.button:hover {
-	background: rgba(123, 70, 148, 0.8) !important;
+	background: rgba(105, 128, 148, 0.88) !important;
         border: 0px solid #704882 !important;
 	border-radius: 5px;
-        color: #e1cceb !important; 
-        text-shadow: 1px 1px 2px #936fa1 !important;
+        color: #f2e7e2 !important; 
+        text-shadow: 1px 1px 2px #bd9285 !important;
 	transform: scale(1.15);         /* увеличиваем текст на 15% */
 }
 
@@ -187,11 +189,11 @@ a.btn.btn-default.button:hover {
 .alert-warning,
 .alert-danger,
 .alert-success {
-	background: rgba(95, 35, 110, 0.6) !important;
-	border: solid 1px #af8fba ;
-	color: #af8fba;
+	background: rgba(58, 79, 99, 0.76) !important;
+	border: solid 1px #d8c1b5 ;
+	color: #d8c1b5;
 	border-radius: 5px !important;
-        box-shadow: 0px 0px 10px #af8fba !important;
+        box-shadow: 0px 0px 10px #d8c1b5 !important;
         margin-top: 10px;
 }
 
@@ -208,48 +210,48 @@ a.btn.btn-default.button:hover {
 /* BIGGEST HEADER ("___"'s DEN) */
 
 h1 {
-	color: #664575 !important;
+	color: #536477 !important;
 	font-size: 60px;
 	text-align: center;
         font-family: "Almendra";
-text-shadow: #664575 1px 0px 8px !important;
+text-shadow: #536477 1px 0px 8px !important;
 }
 
 
 /* MEDIUM HEADER */
 
 h2 {
-	color: #664575;
+	color: #536477;
 	font-size: 24px;
 	text-align: center;
-text-shadow: 1px 2px 2px #50365c;
+text-shadow: 1px 2px 2px #3e5265;
 }
 
 
 /* SMALL HEADER */
 
 h3 {
-	color: #664575 !important;
+	color: #536477 !important;
 	font-size: 14px !important;
-text-shadow: 1px 2px 2px #50365c;
+text-shadow: 1px 2px 2px #3e5265;
 }
 
 /* RIGHT SIDE PANEL HEADER */
 
 .sidebar h3 {
-	color: #664575 !important;
+	color: #536477 !important;
         font-size: 26px !important;
         font-family: "Almendra", serif;
 	text-align: center;
-	text-shadow: #664575 1px 0px 8px;
+	text-shadow: #536477 1px 0px 8px;
 }
 
 /* RIGHT SIDE PANELS */
 .panel {
-	background: rgba(95, 35, 110, 0.6) !important;
+	background: rgba(58, 79, 99, 0.76) !important;
 	box-shadow: 1px 2px 1px #834ea3 !important;
 	border: solid 0px #834ea3 !important;
-	color: #e1cceb !important;
+	color: #f2e7e2 !important;
 	border-radius: 5px
 }
 
@@ -259,7 +261,7 @@ text-shadow: 1px 2px 2px #50365c;
 
 /* ENERGY BAR BACKGROUND */
 .progress {
-	background: rgb(184, 99, 191);
+	background: rgb(190, 145, 119);
 background: rgb(72,74,115);
 	color: #000000 !important;
 	border-radius: 5px !important;
@@ -268,7 +270,7 @@ background: rgb(72,74,115);
 
 /* ENERGY BAR COLOR */
 .progress-bar {
-         background: #e3ba54;
+         background: #e9bd70;
 background: linear-gradient(90deg,rgba(153, 97, 173, 0.8) 0%, rgba(224, 137, 210, 0.8) 100%);
 	color: #000000 !important;
 	border-radius: 5px !important;
@@ -278,8 +280,8 @@ background: linear-gradient(90deg,rgba(153, 97, 173, 0.8) 0%, rgba(224, 137, 210
 
 /* ENERGY BAR TEXT */
 .progress div {
-	color: #f4e6fa !important;
-text-shadow: 1px 2px 2px #decaeb !important;
+	color: #fff5e9 !important;
+text-shadow: 1px 2px 2px #d8c3b4 !important;
 }
 
 
@@ -287,25 +289,25 @@ text-shadow: 1px 2px 2px #decaeb !important;
 /* CHAT */
 
 .s-chat-message:nth-child(even) /* Even Numbered Messages */ {
-	background: rgba(100, 50, 107, 0.9) !important;
-        color: #664575 !important;
+	background: rgba(79, 99, 117, 0.92) !important;
+        color: #536477 !important;
 	border: none !important
 }
 
 .s-chat-message:nth-child(odd) /* Odd Numbered Messages */ {
 	background: rgba(1, 1, 1, 0.2) !important;
-        color: #664575 !important;
+        color: #536477 !important;
 	border: none !important
 }
 
 .s-chat-message__pinned /* Pinned Message */ {
 	background: rgba(1, 1, 1, 0.2) !important;
-        color: #664575 !important;
+        color: #536477 !important;
 	border: none !important
 }
 
 .s-chat-message_timestamp /* Timestamps */ {
-	color: #664575 !important;
+	color: #536477 !important;
 }
 
 div#chatMessageContainer {
@@ -314,7 +316,7 @@ div#chatMessageContainer {
 
 button#label_currentChannel /* Channel Button ie. Main, Sales */ {
 	background: rgba(1, 1, 1, 0.5) !important;
-        color: #664575 !important;
+        color: #536477 !important;
 	border: none !important
 }
 
@@ -324,10 +326,10 @@ button#label_currentChannel /* Channel Button ie. Main, Sales */ {
 /* PANEL BACKGROUND COLOR */
 
 .table {
-	background: rgba(95, 35, 110, 0.6) !important;
+	background: rgba(58, 79, 99, 0.76) !important;
 	box-shadow: 1px 2px 2px #834ea3 !important;
 	border: solid 1px #834ea3 !important;
-	color: #e1cceb !important;
+	color: #f2e7e2 !important;
 	border-radius: 5px !important;
 	border-collapse: separate;
 }
@@ -349,7 +351,7 @@ button#label_currentChannel /* Channel Button ie. Main, Sales */ {
     width: 100%;
     height: 100%;
     opacity: 60%;
-    background-image:     url('https://wallpapershome.com/images/pages/pic_h/26273.jpg') !important;
+    background-image: linear-gradient(135deg, rgba(79, 99, 117, 0.78), rgba(180, 132, 119, 0.48), rgba(223, 211, 205, 0.52)) !important;
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
@@ -361,11 +363,11 @@ button#label_currentChannel /* Channel Button ie. Main, Sales */ {
 .top,
 .bottom,
 th {
-	background: rgba(145, 112, 161,0.8) !important;
+	background: rgba(100, 124, 145, 0.86) !important;
 /*background: linear-gradient(0deg, rgba(105, 46, 120, 1) 0%, rgba(107, 36, 150, 0.81) 100%) !important;*/
-	color: #664575 !important;
+	color: #536477 !important;
 	border-radius: 5px !important;
-         text-shadow: 1px 1px 2px #614a6b; 
+         text-shadow: 1px 1px 2px #52677a; 
 
       
 
@@ -389,15 +391,15 @@ td.bottom a {
 /* Color behind "Level, Stats, Branch, Territory" etc. */
 
 .inner-table .left {
-	background: rgba(110, 69, 125, 0.6) !important;
-        color: #664575;
+	background: rgba(105, 124, 140, 0.72) !important;
+        color: #536477;
         text-shadow: 1px 3px 2px black !important;
 	border-radius: 5px !important;
 box-shadow: 1px 2px 1px #834ea3 !important;
 }
 /* LION NAME COLOR */
 #about .xlarge.b .bigger {
-        color: #664575 !important;
+        color: #536477 !important;
         z-index: 1;
         position:relative;
 }
@@ -407,11 +409,11 @@ box-shadow: 1px 2px 1px #834ea3 !important;
 /* Color behind the number of all of the things above */
 
 .inner-table .right {
-	background: rgba(110, 69, 125, 0.6);
+	background: rgba(105, 124, 140, 0.72);
 	border-radius: 5px !important;
 box-shadow: 1px 2px 1px #834ea3 !important;
-color: #664575;
- text-shadow: 1px 2px 3px #8d769c !important;
+color: #536477;
+ text-shadow: 1px 2px 3px #a9aeb5 !important;
 }
 
 td.right {
@@ -427,7 +429,7 @@ td.right {
 
 .cave-grid,
 .mound-grid {
-	background: rgba(95, 35, 110, 0.6) !important;
+	background: rgba(58, 79, 99, 0.76) !important;
 	box-shadow: 1px 2px 2px #834ea3 !important;
 	border: solid 1px #834ea3 !important;
         border-radius: 5px !important;
@@ -436,12 +438,12 @@ td.right {
 /* FEED ALL, PLAY ALL */
 
 .feature {
-	background: #786585 !important;
+	background: #71869a !important;
 	border-radius: 5px !important;
-        box-shadow: 1px 2px 1px #604a69 !important;
-        border: 1px solid #af8fba !important;
+        box-shadow: 1px 2px 1px #536a7d !important;
+        border: 1px solid #d8c1b5 !important;
          text-shadow: 1px 2px 2px #9a87a87a !important;
-	color:  #d6c5e0 !important;
+	color:  #f3e6df !important;
 	opacity: 80%;
 }
 
@@ -449,8 +451,8 @@ td.right {
 
 .feature,
 div.left {
-	background: rgba(145, 112, 161,0.8) !important;
-/*background: linear-gradient(0deg, rgba(144, 98, 156, 0.5) 0%, rgba(118, 13, 120, 0.7) 100%);*/
+	background: rgba(100, 124, 145, 0.86) !important;
+/*background: linear-gradient(0deg, rgba(111, 137, 157, 0.58) 0%, rgba(177, 116, 108, 0.68) 100%);*/
 border-radius: 5px;
 box-shadow: 0px 1px 1px black;
 
@@ -545,7 +547,7 @@ transform: scale(1.05);         /* увеличиваем текст на 15% */
 /* Block of color behind "Territory Description, Player Name, Avatar URL" etc. */
 
 .table .left {
-	background: rgba(100, 50, 107, 0.9) !important;
+	background: rgba(79, 99, 117, 0.92) !important;
 	box-shadow: 1px 2px 1px #834ea3 !important;
 	border: solid 2px #834ea3 !important;
         border-radius: 5px;
@@ -556,11 +558,11 @@ transform: scale(1.05);         /* увеличиваем текст на 15% */
 input,
 select,
 textarea {
-	background: rgba(137, 131, 165, 0.3) !important;
+	background: rgba(220, 211, 207, 0.34) !important;
 	box-shadow: 1px 2px 1px #834ea3 !important;
 	border: solid 2px #834ea3 !important;
 	border-radius: 5px !important;
-	color: #664575 !important;
+	color: #536477 !important;
 	box-shadow: none !important;
 	text-shadow: none !important;
 }
@@ -568,12 +570,12 @@ textarea {
 /* ACCOUNT OPTIONS PANELS  (Friend Requests Toggles, etc.) */
 
 .item-header {
-	background: rgba(100, 50, 107, 0.9) !important;
+	background: rgba(79, 99, 117, 0.92) !important;
 	box-shadow: 1px 2px 1px #834ea3 !important;
 	border: solid 0px #834ea3 !important;
         border-radius: 5px;
 	color: #FFFFFF  !important;
-text-shadow: 1px 2px 2px #8d769c !important;
+text-shadow: 1px 2px 2px #a9aeb5 !important;
 }
 
 .item {
@@ -595,7 +597,7 @@ div.slider.round::before /* Circle Part */ {
 /* Copyright, Terms of Service, CoC, etc. */
 
 div.container.footer.center.white.visible-lg.visible-md.visible-sm, div.container.footer.center.white.visible-lg.visible-md.visible-sm a {
-        color: #664575 !important;
+        color: #536477 !important;
         text-shadow: 1px 1px 1
 px #978cb8 !important;
 }
@@ -604,9 +606,9 @@ px #978cb8 !important;
 
 a:link,
 a:visited {
-	color: #ddcae0 !important;
-text-shadow: #664575 1px 0px 8px !important;
-	border-bottom: 0px solid #ddcae0 !important;
+	color: #f0e4dc !important;
+text-shadow: #536477 1px 0px 8px !important;
+	border-bottom: 0px solid #f0e4dc !important;
 	transition: 0.5s !important;
 }
 
@@ -622,7 +624,7 @@ a.external-link:hover {
 /* LINK HOVER COLOR */
 
 a:hover {
-	color: #bba3c9 !important;
+	color: #dfb9a9 !important;
 }
 
 
@@ -650,12 +652,12 @@ a:hover {
 
 .smallbox {
 	float: right;
-	background: rgb(184, 99, 191);
-background: linear-gradient(0deg, rgba(144, 98, 156, 0.5) 0%, rgba(118, 13, 120, 0.7) 100%);
-	color: #664575;
+	background: rgb(190, 145, 119);
+background: linear-gradient(0deg, rgba(111, 137, 157, 0.58) 0%, rgba(177, 116, 108, 0.68) 100%);
+	color: #536477;
 	padding: 10px;
-	border: solid 1px #b399ba;
-    box-shadow: 0px 0px 10px 2px #8d769c;
+	border: solid 1px #d8b9a9;
+    box-shadow: 0px 0px 10px 2px #a9aeb5;
 	border-radius: 5px;
 	margin: 5px;
     transition: 3s;
@@ -668,12 +670,12 @@ background: linear-gradient(0deg, rgba(144, 98, 156, 0.5) 0%, rgba(118, 13, 120,
 
 .mediumbox {
 	float: left;
-	background: rgb(184, 99, 191);
-background: linear-gradient(0deg, rgba(144, 98, 156, 0.5) 0%, rgba(118, 13, 120, 0.7) 100%);
-	color: #664575;
+	background: rgb(190, 145, 119);
+background: linear-gradient(0deg, rgba(111, 137, 157, 0.58) 0%, rgba(177, 116, 108, 0.68) 100%);
+	color: #536477;
 	padding: 10px;
-	border: solid 1px #b399ba;
-    box-shadow: 0px 0px 10px 2px #8d769c;
+	border: solid 1px #d8b9a9;
+    box-shadow: 0px 0px 10px 2px #a9aeb5;
 	border-radius: 5px;
 	margin: 5px;
     transition: 3s;
@@ -686,12 +688,12 @@ background: linear-gradient(0deg, rgba(144, 98, 156, 0.5) 0%, rgba(118, 13, 120,
 
 .largebox {
 	float: center;
-	background: rgb(184, 99, 191);
-background: linear-gradient(0deg, rgba(144, 98, 156, 0.5) 0%, rgba(118, 13, 120, 0.7) 100%);
-	color: #664575;
+	background: rgb(190, 145, 119);
+background: linear-gradient(0deg, rgba(111, 137, 157, 0.58) 0%, rgba(177, 116, 108, 0.68) 100%);
+	color: #536477;
 	padding: 10px;
-	border: solid 1px #b399ba;
-        box-shadow: 0px 0px 10px 2px #8d769c;
+	border: solid 1px #d8b9a9;
+        box-shadow: 0px 0px 10px 2px #a9aeb5;
 	border-radius: 5px;
 	margin: 5px;
 	height: 350px;
@@ -706,12 +708,12 @@ background: linear-gradient(0deg, rgba(144, 98, 156, 0.5) 0%, rgba(118, 13, 120,
 
 .smallhoverbox {
 	float: right;
-	background: rgb(184, 99, 191);
-background: linear-gradient(0deg, rgba(144, 98, 156, 0.5) 0%, rgba(118, 13, 120, 0.7) 100%);
-	color: #664575;
+	background: rgb(190, 145, 119);
+background: linear-gradient(0deg, rgba(111, 137, 157, 0.58) 0%, rgba(177, 116, 108, 0.68) 100%);
+	color: #536477;
 	padding: 10px;
-	border: solid 1px #b399ba;
-    box-shadow: 0px 0px 10px 2px #8d769c;
+	border: solid 1px #d8b9a9;
+    box-shadow: 0px 0px 10px 2px #a9aeb5;
 	border-radius: 5px;
 	margin: 5px;
     transition: 3s;
@@ -729,12 +731,12 @@ background: linear-gradient(0deg, rgba(144, 98, 156, 0.5) 0%, rgba(118, 13, 120,
 
 .mediumhoverbox {
 	float: left;
-	background: rgb(184, 99, 191);
-background: linear-gradient(0deg, rgba(144, 98, 156, 0.5) 0%, rgba(118, 13, 120, 0.7) 100%);
-	color: #664575;
+	background: rgb(190, 145, 119);
+background: linear-gradient(0deg, rgba(111, 137, 157, 0.58) 0%, rgba(177, 116, 108, 0.68) 100%);
+	color: #536477;
 	padding: 10px;
-	border: solid 1px #b399ba;
-    box-shadow: 0px 0px 10px 2px #8d769c;
+	border: solid 1px #d8b9a9;
+    box-shadow: 0px 0px 10px 2px #a9aeb5;
 	border-radius: 5px;
 	margin: 5px;
     transition: 3s;
@@ -752,12 +754,12 @@ background: linear-gradient(0deg, rgba(144, 98, 156, 0.5) 0%, rgba(118, 13, 120,
 
 .largehoverbox {
 	float: center;
-	background: rgb(184, 99, 191);
-background: linear-gradient(0deg, rgba(144, 98, 156, 0.5) 0%, rgba(118, 13, 120, 0.7) 100%);
-	color: #664575;
+	background: rgb(190, 145, 119);
+background: linear-gradient(0deg, rgba(111, 137, 157, 0.58) 0%, rgba(177, 116, 108, 0.68) 100%);
+	color: #536477;
 	padding: 10px;
-	border: solid 1px #b399ba;
-    box-shadow: 0px 0px 10px 2px #8d769c;
+	border: solid 1px #d8b9a9;
+    box-shadow: 0px 0px 10px 2px #a9aeb5;
 	border-radius: 5px;
 	margin: 5px;
     transition: 3s;
@@ -776,13 +778,13 @@ background: linear-gradient(0deg, rgba(144, 98, 156, 0.5) 0%, rgba(118, 13, 120,
 
 .largehoverbox::-webkit-scrollbar-track, .mediumhoverbox::-webkit-scrollbar-track, .smallhoverbox::-webkit-scrollbar-track, 
 .largebox::-webkit-scrollbar-track, .mediumbox::-webkit-scrollbar-track, .smallbox::-webkit-scrollbar-track {
-    background: #8d769c;
+    background: #a9aeb5;
     border-radius: 5px !important; 
 }
 
 .largehoverbox::-webkit-scrollbar-thumb, .mediumhoverbox::-webkit-scrollbar-thumb, .smallhoverbox::-webkit-scrollbar-thumb, 
 .largebox::-webkit-scrollbar-thumb, .mediumbox::-webkit-scrollbar-thumb, .smallbox::-webkit-scrollbar-thumb  {
-    background:  #5f4e82;
+    background:  #647e91;
     border-radius: 5px !important; 
 }
 
@@ -834,8 +836,8 @@ border-radius: 0px !important;
 /* BACKGROUND */
 
 ::-webkit-scrollbar-track {
-	background: #504e5f;
-        border: solid 1px #0e0229;
+	background: #34495d;
+        border: solid 1px #26384a;
 border-radius: 0px !important;
 }
 
@@ -843,7 +845,7 @@ border-radius: 0px !important;
 /* "THUMB" */
 
 ::-webkit-scrollbar-thumb {
-	background: #77748b;
+	background: #a9b8c4;
 	border-radius: 5px;
 }
 
