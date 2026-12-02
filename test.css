@@ -16,7 +16,7 @@ Please do NOT remove this credit, unless your coding becomes unrecognizable from
 /* Фон и весь текст не считая шапки, название логова */
 
 body {
-	background: radial-gradient(ellipse at 50% 12%, rgba(239, 199, 166, 0.42) 0%, transparent 42%), linear-gradient(180deg, #bd8296 0%, #d5aab5 38%, #e8c4cb 68%, #f5e5e5 100%) fixed;
+	background: linear-gradient(rgba(211, 151, 169, 0.28), rgba(211, 151, 169, 0.28)), url('https://i.postimg.cc/JH4gSH5w/Uf7J8Rljttkg8Fdm-Qg-Ns-Pm4n-Bgc-ZT-W-yr-J4ub-N7K6r2-jz981Fa-No-Z9IEv6i-Pqv2Od-Dx-VNTJxh-I8c-Hbx3u1ON.jpg') center center fixed;
 	background-size: cover;
         height: 100%;
         width: 100%;
