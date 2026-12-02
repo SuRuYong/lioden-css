@@ -7,7 +7,7 @@ Please do NOT remove this credit, unless your coding becomes unrecognizable from
 
 /* HEAVILY EDITED BY BAKAKONEKO (#513777): new codes, fixed things, personal comms */
 
-/* DAWN — зимний рассвет: ледяной голубовато-серый, пыльная роза, сливочный и золото */
+/* DAWN — розовый зимний рассвет: пудровая роза, нежный румянец, сливочный и золото */
 
 /* Загрузка шрифта */
 
@@ -16,21 +16,21 @@ Please do NOT remove this credit, unless your coding becomes unrecognizable from
 /* Фон и весь текст не считая шапки, название логова */
 
 body {
-	background: radial-gradient(ellipse at 50% 12%, rgba(239, 199, 166, 0.42) 0%, transparent 42%), linear-gradient(180deg, #657b91 0%, #a7aab5 38%, #d8c4c3 68%, #e9e1dc 100%) fixed;
+	background: radial-gradient(ellipse at 50% 12%, rgba(239, 199, 166, 0.42) 0%, transparent 42%), linear-gradient(180deg, #bd8296 0%, #d5aab5 38%, #e8c4cb 68%, #f5e5e5 100%) fixed;
 	background-size: cover;
         height: 100%;
         width: 100%;
         background-repeat: no-repeat;
 	font-family: "Metamorphous", serif;
         color: #f5eee9;
-	text-shadow: #536477 1px 0px 8px !important;
+	text-shadow: #875568 1px 0px 8px !important;
 }
 
 /* Основа */
 
 .container.main {
-	background: rgba(116, 139, 158, 0.06);
-	border: 0px solid #718394;
+	background: rgba(205, 143, 160, 0.08);
+	border: 0px solid #c18a9d;
 	box-shadow: none;
 	border-radius: 0px
 }
@@ -44,9 +44,9 @@ body {
 
 .topbar {
 	background: rgb(190, 145, 119);
-background: linear-gradient(0deg, rgba(111, 137, 157, 0.58) 0%, rgba(177, 116, 108, 0.68) 100%);
+background: linear-gradient(0deg, rgba(196, 126, 148, 0.58) 0%, rgba(224, 157, 164, 0.68) 100%);
 	border-top: none;
-	color: #fff5e9;
+	color: #fff1ed;
         font-family: "Comic Neue", cursive;
 text-shadow: 1px 2px 2px black;
 	border-radius: 5px;
@@ -57,20 +57,20 @@ text-shadow: 1px 2px 2px black;
 }
 
 .container.topbar .welcomeback a {
-    color: #d8b9a9 !important;
+    color: #e8b7bd !important;
 }
 ul.toplinks a { 
-color: #f0e4dc !important;
+color: #f8e3e1 !important;
 }
 ul.toplinks a:hover { 
-color: #dfb9a9 !important; }
+color: #e9aeb5 !important; }
 
 /* Навигация */
 
 .navbar {
-	background: rgba(100, 124, 145, 0.86) !important;
+	background: rgba(184, 112, 137, 0.88) !important;
 	border-bottom: none;
-	color: #e4d9d6;
+	color: #f2d9d9;
         font-family: "Almendra", serif;
 text-shadow: 1px 2px 2px black;
 	border-radius: 5px;
@@ -78,7 +78,7 @@ text-shadow: 1px 2px 2px black;
 
 /* Плавный переход для всех ссылок */
 .navbar li a {
-    color: #e4d9d6 !important;
+    color: #f2d9d9 !important;
     transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1); /* spring effect */
     display: inline-block; /* важно для transform */
 }
@@ -101,7 +101,7 @@ background: linear-gradient(0deg, rgba(105, 46, 120, 1) 0%, rgba(107, 36, 150, 0
 }
 
 .breadcrumb .active {
-	color: #e4d9d6
+	color: #f2d9d9
 }
 
 @media only screen and (max-width: 1199px) and (min-width: 992px)  {
@@ -125,61 +125,61 @@ background: linear-gradient(0deg, rgba(105, 46, 120, 1) 0%, rgba(107, 36, 150, 0
 /* Кнопка Закладки */
 
 input.floatright {
-	background: rgba(105, 128, 148, 0.88) !important;
+	background: rgba(184, 112, 137, 0.88) !important;
         border: 0px solid #704882 !important;
 	border-radius: 5px;
-	color: #f0e4dc !important;
+	color: #f8e3e1 !important;
 	   transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1); /* spring effect */
     display: inline-block; /* важно для transform */
 }
 input.floatright:hover { 
-background: rgba(105, 128, 148, 0.88) !important;
+background: rgba(184, 112, 137, 0.88) !important;
         border: 0px solid #704882 !important;
 	border-radius: 5px;
-	color: #dfb9a9 !important; 
-        text-shadow: 1px 1px 2px #bd9285 !important;
+	color: #e9aeb5 !important; 
+        text-shadow: 1px 1px 2px #c98591 !important;
 	 transform: scale(1.15);         /* увеличиваем текст на 15% */
  }
 
 /* SWITCH ACCOUNT BUTTON */
 
 button.button {
-	background: rgba(105, 128, 148, 0.88) !important;
+	background: rgba(184, 112, 137, 0.88) !important;
         border: 0px solid #704882 !important;
 	border-radius: 5px;
-        color: #f0e4dc !important; 
+        color: #f8e3e1 !important; 
 	text-shadow: 1px 1px 0px #605d79 !important;
 	   transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1); /* spring effect */
     display: inline-block; /* важно для transform */
 }
 
 button.button:hover {
-	background: rgba(105, 128, 148, 0.88) !important;
+	background: rgba(184, 112, 137, 0.88) !important;
         border: 0px solid #704882 !important;
 	border-radius: 5px;
-        color: #f2e7e2 !important; 
-        text-shadow: 1px 1px 2px #bd9285 !important;
+        color: #fff0eb !important; 
+        text-shadow: 1px 1px 2px #c98591 !important;
 	transform: scale(1.15);         /* увеличиваем текст на 15% */
 }
 
 /* BUG BOX BUTTON */
 
 a.btn.btn-default.button {
-	background: rgba(105, 128, 148, 0.88) !important;
+	background: rgba(184, 112, 137, 0.88) !important;
         border: 0px solid #704882 !important;
 	border-radius: 5px;
-        color: #f0e4dc !important; 
+        color: #f8e3e1 !important; 
 	text-shadow: 1px 1px 0px #605d79 !important;
 	   transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1); /* spring effect */
     display: inline-block; /* важно для transform */
 }
 
 a.btn.btn-default.button:hover {
-	background: rgba(105, 128, 148, 0.88) !important;
+	background: rgba(184, 112, 137, 0.88) !important;
         border: 0px solid #704882 !important;
 	border-radius: 5px;
-        color: #f2e7e2 !important; 
-        text-shadow: 1px 1px 2px #bd9285 !important;
+        color: #fff0eb !important; 
+        text-shadow: 1px 1px 2px #c98591 !important;
 	transform: scale(1.15);         /* увеличиваем текст на 15% */
 }
 
@@ -189,11 +189,11 @@ a.btn.btn-default.button:hover {
 .alert-warning,
 .alert-danger,
 .alert-success {
-	background: rgba(58, 79, 99, 0.76) !important;
-	border: solid 1px #d8c1b5 ;
-	color: #d8c1b5;
+	background: rgba(119, 72, 91, 0.78) !important;
+	border: solid 1px #e7c0bf ;
+	color: #e7c0bf;
 	border-radius: 5px !important;
-        box-shadow: 0px 0px 10px #d8c1b5 !important;
+        box-shadow: 0px 0px 10px #e7c0bf !important;
         margin-top: 10px;
 }
 
@@ -210,48 +210,48 @@ a.btn.btn-default.button:hover {
 /* BIGGEST HEADER ("___"'s DEN) */
 
 h1 {
-	color: #536477 !important;
+	color: #875568 !important;
 	font-size: 60px;
 	text-align: center;
         font-family: "Almendra";
-text-shadow: #536477 1px 0px 8px !important;
+text-shadow: #875568 1px 0px 8px !important;
 }
 
 
 /* MEDIUM HEADER */
 
 h2 {
-	color: #536477;
+	color: #875568;
 	font-size: 24px;
 	text-align: center;
-text-shadow: 1px 2px 2px #3e5265;
+text-shadow: 1px 2px 2px #795064;
 }
 
 
 /* SMALL HEADER */
 
 h3 {
-	color: #536477 !important;
+	color: #875568 !important;
 	font-size: 14px !important;
-text-shadow: 1px 2px 2px #3e5265;
+text-shadow: 1px 2px 2px #795064;
 }
 
 /* RIGHT SIDE PANEL HEADER */
 
 .sidebar h3 {
-	color: #536477 !important;
+	color: #875568 !important;
         font-size: 26px !important;
         font-family: "Almendra", serif;
 	text-align: center;
-	text-shadow: #536477 1px 0px 8px;
+	text-shadow: #875568 1px 0px 8px;
 }
 
 /* RIGHT SIDE PANELS */
 .panel {
-	background: rgba(58, 79, 99, 0.76) !important;
+	background: rgba(119, 72, 91, 0.78) !important;
 	box-shadow: 1px 2px 1px #834ea3 !important;
 	border: solid 0px #834ea3 !important;
-	color: #f2e7e2 !important;
+	color: #fff0eb !important;
 	border-radius: 5px
 }
 
@@ -280,8 +280,8 @@ background: linear-gradient(90deg,rgba(153, 97, 173, 0.8) 0%, rgba(224, 137, 210
 
 /* ENERGY BAR TEXT */
 .progress div {
-	color: #fff5e9 !important;
-text-shadow: 1px 2px 2px #d8c3b4 !important;
+	color: #fff1ed !important;
+text-shadow: 1px 2px 2px #e8c5c3 !important;
 }
 
 
@@ -289,25 +289,25 @@ text-shadow: 1px 2px 2px #d8c3b4 !important;
 /* CHAT */
 
 .s-chat-message:nth-child(even) /* Even Numbered Messages */ {
-	background: rgba(79, 99, 117, 0.92) !important;
-        color: #536477 !important;
+	background: rgba(151, 91, 111, 0.92) !important;
+        color: #875568 !important;
 	border: none !important
 }
 
 .s-chat-message:nth-child(odd) /* Odd Numbered Messages */ {
 	background: rgba(1, 1, 1, 0.2) !important;
-        color: #536477 !important;
+        color: #875568 !important;
 	border: none !important
 }
 
 .s-chat-message__pinned /* Pinned Message */ {
 	background: rgba(1, 1, 1, 0.2) !important;
-        color: #536477 !important;
+        color: #875568 !important;
 	border: none !important
 }
 
 .s-chat-message_timestamp /* Timestamps */ {
-	color: #536477 !important;
+	color: #875568 !important;
 }
 
 div#chatMessageContainer {
@@ -316,7 +316,7 @@ div#chatMessageContainer {
 
 button#label_currentChannel /* Channel Button ie. Main, Sales */ {
 	background: rgba(1, 1, 1, 0.5) !important;
-        color: #536477 !important;
+        color: #875568 !important;
 	border: none !important
 }
 
@@ -326,10 +326,10 @@ button#label_currentChannel /* Channel Button ie. Main, Sales */ {
 /* PANEL BACKGROUND COLOR */
 
 .table {
-	background: rgba(58, 79, 99, 0.76) !important;
+	background: rgba(119, 72, 91, 0.78) !important;
 	box-shadow: 1px 2px 2px #834ea3 !important;
 	border: solid 1px #834ea3 !important;
-	color: #f2e7e2 !important;
+	color: #fff0eb !important;
 	border-radius: 5px !important;
 	border-collapse: separate;
 }
@@ -363,11 +363,11 @@ button#label_currentChannel /* Channel Button ie. Main, Sales */ {
 .top,
 .bottom,
 th {
-	background: rgba(100, 124, 145, 0.86) !important;
+	background: rgba(184, 112, 137, 0.88) !important;
 /*background: linear-gradient(0deg, rgba(105, 46, 120, 1) 0%, rgba(107, 36, 150, 0.81) 100%) !important;*/
-	color: #536477 !important;
+	color: #875568 !important;
 	border-radius: 5px !important;
-         text-shadow: 1px 1px 2px #52677a; 
+         text-shadow: 1px 1px 2px #805467; 
 
       
 
@@ -391,15 +391,15 @@ td.bottom a {
 /* Color behind "Level, Stats, Branch, Territory" etc. */
 
 .inner-table .left {
-	background: rgba(105, 124, 140, 0.72) !important;
-        color: #536477;
+	background: rgba(191, 127, 145, 0.72) !important;
+        color: #875568;
         text-shadow: 1px 3px 2px black !important;
 	border-radius: 5px !important;
 box-shadow: 1px 2px 1px #834ea3 !important;
 }
 /* LION NAME COLOR */
 #about .xlarge.b .bigger {
-        color: #536477 !important;
+        color: #875568 !important;
         z-index: 1;
         position:relative;
 }
@@ -409,11 +409,11 @@ box-shadow: 1px 2px 1px #834ea3 !important;
 /* Color behind the number of all of the things above */
 
 .inner-table .right {
-	background: rgba(105, 124, 140, 0.72);
+	background: rgba(191, 127, 145, 0.72);
 	border-radius: 5px !important;
 box-shadow: 1px 2px 1px #834ea3 !important;
-color: #536477;
- text-shadow: 1px 2px 3px #a9aeb5 !important;
+color: #875568;
+ text-shadow: 1px 2px 3px #d8b6bd !important;
 }
 
 td.right {
@@ -429,7 +429,7 @@ td.right {
 
 .cave-grid,
 .mound-grid {
-	background: rgba(58, 79, 99, 0.76) !important;
+	background: rgba(119, 72, 91, 0.78) !important;
 	box-shadow: 1px 2px 2px #834ea3 !important;
 	border: solid 1px #834ea3 !important;
         border-radius: 5px !important;
@@ -438,12 +438,12 @@ td.right {
 /* FEED ALL, PLAY ALL */
 
 .feature {
-	background: #71869a !important;
+	background: #bd8296 !important;
 	border-radius: 5px !important;
         box-shadow: 1px 2px 1px #536a7d !important;
-        border: 1px solid #d8c1b5 !important;
+        border: 1px solid #e7c0bf !important;
          text-shadow: 1px 2px 2px #9a87a87a !important;
-	color:  #f3e6df !important;
+	color:  #fae8e5 !important;
 	opacity: 80%;
 }
 
@@ -451,8 +451,8 @@ td.right {
 
 .feature,
 div.left {
-	background: rgba(100, 124, 145, 0.86) !important;
-/*background: linear-gradient(0deg, rgba(111, 137, 157, 0.58) 0%, rgba(177, 116, 108, 0.68) 100%);*/
+	background: rgba(184, 112, 137, 0.88) !important;
+/*background: linear-gradient(0deg, rgba(196, 126, 148, 0.58) 0%, rgba(224, 157, 164, 0.68) 100%);*/
 border-radius: 5px;
 box-shadow: 0px 1px 1px black;
 
@@ -547,7 +547,7 @@ transform: scale(1.05);         /* увеличиваем текст на 15% */
 /* Block of color behind "Territory Description, Player Name, Avatar URL" etc. */
 
 .table .left {
-	background: rgba(79, 99, 117, 0.92) !important;
+	background: rgba(151, 91, 111, 0.92) !important;
 	box-shadow: 1px 2px 1px #834ea3 !important;
 	border: solid 2px #834ea3 !important;
         border-radius: 5px;
@@ -558,11 +558,11 @@ transform: scale(1.05);         /* увеличиваем текст на 15% */
 input,
 select,
 textarea {
-	background: rgba(220, 211, 207, 0.34) !important;
+	background: rgba(238, 207, 210, 0.38) !important;
 	box-shadow: 1px 2px 1px #834ea3 !important;
 	border: solid 2px #834ea3 !important;
 	border-radius: 5px !important;
-	color: #536477 !important;
+	color: #875568 !important;
 	box-shadow: none !important;
 	text-shadow: none !important;
 }
@@ -570,12 +570,12 @@ textarea {
 /* ACCOUNT OPTIONS PANELS  (Friend Requests Toggles, etc.) */
 
 .item-header {
-	background: rgba(79, 99, 117, 0.92) !important;
+	background: rgba(151, 91, 111, 0.92) !important;
 	box-shadow: 1px 2px 1px #834ea3 !important;
 	border: solid 0px #834ea3 !important;
         border-radius: 5px;
 	color: #FFFFFF  !important;
-text-shadow: 1px 2px 2px #a9aeb5 !important;
+text-shadow: 1px 2px 2px #d8b6bd !important;
 }
 
 .item {
@@ -597,7 +597,7 @@ div.slider.round::before /* Circle Part */ {
 /* Copyright, Terms of Service, CoC, etc. */
 
 div.container.footer.center.white.visible-lg.visible-md.visible-sm, div.container.footer.center.white.visible-lg.visible-md.visible-sm a {
-        color: #536477 !important;
+        color: #875568 !important;
         text-shadow: 1px 1px 1
 px #978cb8 !important;
 }
@@ -606,9 +606,9 @@ px #978cb8 !important;
 
 a:link,
 a:visited {
-	color: #f0e4dc !important;
-text-shadow: #536477 1px 0px 8px !important;
-	border-bottom: 0px solid #f0e4dc !important;
+	color: #f8e3e1 !important;
+text-shadow: #875568 1px 0px 8px !important;
+	border-bottom: 0px solid #f8e3e1 !important;
 	transition: 0.5s !important;
 }
 
@@ -624,7 +624,7 @@ a.external-link:hover {
 /* LINK HOVER COLOR */
 
 a:hover {
-	color: #dfb9a9 !important;
+	color: #e9aeb5 !important;
 }
 
 
@@ -653,11 +653,11 @@ a:hover {
 .smallbox {
 	float: right;
 	background: rgb(190, 145, 119);
-background: linear-gradient(0deg, rgba(111, 137, 157, 0.58) 0%, rgba(177, 116, 108, 0.68) 100%);
-	color: #536477;
+background: linear-gradient(0deg, rgba(196, 126, 148, 0.58) 0%, rgba(224, 157, 164, 0.68) 100%);
+	color: #875568;
 	padding: 10px;
-	border: solid 1px #d8b9a9;
-    box-shadow: 0px 0px 10px 2px #a9aeb5;
+	border: solid 1px #e8b7bd;
+    box-shadow: 0px 0px 10px 2px #d8b6bd;
 	border-radius: 5px;
 	margin: 5px;
     transition: 3s;
@@ -671,11 +671,11 @@ background: linear-gradient(0deg, rgba(111, 137, 157, 0.58) 0%, rgba(177, 116, 1
 .mediumbox {
 	float: left;
 	background: rgb(190, 145, 119);
-background: linear-gradient(0deg, rgba(111, 137, 157, 0.58) 0%, rgba(177, 116, 108, 0.68) 100%);
-	color: #536477;
+background: linear-gradient(0deg, rgba(196, 126, 148, 0.58) 0%, rgba(224, 157, 164, 0.68) 100%);
+	color: #875568;
 	padding: 10px;
-	border: solid 1px #d8b9a9;
-    box-shadow: 0px 0px 10px 2px #a9aeb5;
+	border: solid 1px #e8b7bd;
+    box-shadow: 0px 0px 10px 2px #d8b6bd;
 	border-radius: 5px;
 	margin: 5px;
     transition: 3s;
@@ -689,11 +689,11 @@ background: linear-gradient(0deg, rgba(111, 137, 157, 0.58) 0%, rgba(177, 116, 1
 .largebox {
 	float: center;
 	background: rgb(190, 145, 119);
-background: linear-gradient(0deg, rgba(111, 137, 157, 0.58) 0%, rgba(177, 116, 108, 0.68) 100%);
-	color: #536477;
+background: linear-gradient(0deg, rgba(196, 126, 148, 0.58) 0%, rgba(224, 157, 164, 0.68) 100%);
+	color: #875568;
 	padding: 10px;
-	border: solid 1px #d8b9a9;
-        box-shadow: 0px 0px 10px 2px #a9aeb5;
+	border: solid 1px #e8b7bd;
+        box-shadow: 0px 0px 10px 2px #d8b6bd;
 	border-radius: 5px;
 	margin: 5px;
 	height: 350px;
@@ -709,11 +709,11 @@ background: linear-gradient(0deg, rgba(111, 137, 157, 0.58) 0%, rgba(177, 116, 1
 .smallhoverbox {
 	float: right;
 	background: rgb(190, 145, 119);
-background: linear-gradient(0deg, rgba(111, 137, 157, 0.58) 0%, rgba(177, 116, 108, 0.68) 100%);
-	color: #536477;
+background: linear-gradient(0deg, rgba(196, 126, 148, 0.58) 0%, rgba(224, 157, 164, 0.68) 100%);
+	color: #875568;
 	padding: 10px;
-	border: solid 1px #d8b9a9;
-    box-shadow: 0px 0px 10px 2px #a9aeb5;
+	border: solid 1px #e8b7bd;
+    box-shadow: 0px 0px 10px 2px #d8b6bd;
 	border-radius: 5px;
 	margin: 5px;
     transition: 3s;
@@ -732,11 +732,11 @@ background: linear-gradient(0deg, rgba(111, 137, 157, 0.58) 0%, rgba(177, 116, 1
 .mediumhoverbox {
 	float: left;
 	background: rgb(190, 145, 119);
-background: linear-gradient(0deg, rgba(111, 137, 157, 0.58) 0%, rgba(177, 116, 108, 0.68) 100%);
-	color: #536477;
+background: linear-gradient(0deg, rgba(196, 126, 148, 0.58) 0%, rgba(224, 157, 164, 0.68) 100%);
+	color: #875568;
 	padding: 10px;
-	border: solid 1px #d8b9a9;
-    box-shadow: 0px 0px 10px 2px #a9aeb5;
+	border: solid 1px #e8b7bd;
+    box-shadow: 0px 0px 10px 2px #d8b6bd;
 	border-radius: 5px;
 	margin: 5px;
     transition: 3s;
@@ -755,11 +755,11 @@ background: linear-gradient(0deg, rgba(111, 137, 157, 0.58) 0%, rgba(177, 116, 1
 .largehoverbox {
 	float: center;
 	background: rgb(190, 145, 119);
-background: linear-gradient(0deg, rgba(111, 137, 157, 0.58) 0%, rgba(177, 116, 108, 0.68) 100%);
-	color: #536477;
+background: linear-gradient(0deg, rgba(196, 126, 148, 0.58) 0%, rgba(224, 157, 164, 0.68) 100%);
+	color: #875568;
 	padding: 10px;
-	border: solid 1px #d8b9a9;
-    box-shadow: 0px 0px 10px 2px #a9aeb5;
+	border: solid 1px #e8b7bd;
+    box-shadow: 0px 0px 10px 2px #d8b6bd;
 	border-radius: 5px;
 	margin: 5px;
     transition: 3s;
@@ -778,13 +778,13 @@ background: linear-gradient(0deg, rgba(111, 137, 157, 0.58) 0%, rgba(177, 116, 1
 
 .largehoverbox::-webkit-scrollbar-track, .mediumhoverbox::-webkit-scrollbar-track, .smallhoverbox::-webkit-scrollbar-track, 
 .largebox::-webkit-scrollbar-track, .mediumbox::-webkit-scrollbar-track, .smallbox::-webkit-scrollbar-track {
-    background: #a9aeb5;
+    background: #d8b6bd;
     border-radius: 5px !important; 
 }
 
 .largehoverbox::-webkit-scrollbar-thumb, .mediumhoverbox::-webkit-scrollbar-thumb, .smallhoverbox::-webkit-scrollbar-thumb, 
 .largebox::-webkit-scrollbar-thumb, .mediumbox::-webkit-scrollbar-thumb, .smallbox::-webkit-scrollbar-thumb  {
-    background:  #647e91;
+    background:  #b9788e;
     border-radius: 5px !important; 
 }
 
@@ -836,8 +836,8 @@ border-radius: 0px !important;
 /* BACKGROUND */
 
 ::-webkit-scrollbar-track {
-	background: #34495d;
-        border: solid 1px #26384a;
+	background: #70485c;
+        border: solid 1px #654254;
 border-radius: 0px !important;
 }
 
@@ -845,7 +845,7 @@ border-radius: 0px !important;
 /* "THUMB" */
 
 ::-webkit-scrollbar-thumb {
-	background: #a9b8c4;
+	background: #d9b8c0;
 	border-radius: 5px;
 }
 
