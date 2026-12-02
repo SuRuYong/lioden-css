@@ -10,15 +10,15 @@ Please do NOT remove this credit, unless your coding becomes unrecognizable from
 /* Codes made by Pandora (#144118) kept below — may be edited, do not remove credit */
 
 /* ============================================================
-   ПАЛИТРА (для быстрой правки — просто меняй значения ниже)
-   чернила      #59404c   основной текст
-   мягкие чернила #7d5c6b  подписи, футер
-   роза         #d99bb0
-   роза тёмная  #b2587d   ссылки
-   роза светлая #f6dfe6
-   крем         #fdf5ee   панели
-   золото       #e7c48d   рога, акценты
-   иней         #cdd7e6   снег
+   ПАЛИТРА
+   чернила        #59404c   основной текст
+   мягкие чернила #7d5c6b   подписи, футер
+   роза           #d99bb0
+   роза тёмная    #b2587d   ссылки
+   роза светлая   #f6dfe6
+   крем           #fdf5ee   панели
+   золото         #e7c48d   рога, акценты
+   иней           #cdd7e6   снег
    ============================================================ */
 
 /* Загрузка шрифтов */
@@ -26,29 +26,20 @@ Please do NOT remove this credit, unless your coding becomes unrecognizable from
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Marcellus&family=Nunito:wght@400;600&display=swap');
 
 /* ============================================================
-   ФОН
-   Если захочешь свою гифку — раскомментируй блок ниже и вставь
-   ссылку. Он ложится ПОВЕРХ рассвета, полупрозрачный, чтобы текст
-   оставался читаемым:
-
-   body {
-       background-image:
-           linear-gradient(180deg, rgba(253,241,238,0.72) 0%, rgba(247,227,234,0.72) 40%, rgba(219,228,240,0.78) 100%),
-           url('ССЫЛКА_НА_ГИФКУ');
-   }
+   ФОН — гифка с рассветными облаками + мягкая вуаль сверху,
+   чтобы не резало глаза. Гифку менять здесь (одна ссылка),
+   плотность вуали — в первом градиенте.
    ============================================================ */
 
 body {
 	background-color: #f7e3ea;
 	background-image:
-		radial-gradient(ellipse 120% 80% at 18% -5%, rgba(255, 240, 216, 0.95) 0%, rgba(255, 240, 216, 0) 60%),
-		radial-gradient(ellipse 100% 70% at 88% 4%, rgba(226, 196, 232, 0.75) 0%, rgba(226, 196, 232, 0) 62%),
-		radial-gradient(ellipse 90% 60% at 50% 108%, rgba(205, 215, 230, 0.95) 0%, rgba(205, 215, 230, 0) 65%),
-		linear-gradient(180deg, #fdf1ee 0%, #f9e6ec 32%, #f0dcea 62%, #dde5f1 100%);
-	background-attachment: fixed;
-	background-size: cover;
-	background-repeat: no-repeat;
-	background-position: center center;
+		linear-gradient(180deg, rgba(255, 244, 238, 0.62) 0%, rgba(250, 231, 236, 0.52) 40%, rgba(224, 232, 244, 0.62) 100%),
+		url('https://media.giphy.com/media/OxwuhoLnIcWk0/giphy.gif');
+	background-attachment: fixed, fixed;
+	background-size: cover, cover;
+	background-repeat: no-repeat, no-repeat;
+	background-position: center center, center center;
 	min-height: 100%;
 	width: 100%;
 	font-family: "Nunito", "Trebuchet MS", sans-serif;
@@ -58,11 +49,9 @@ body {
 }
 
 /* ============================================================
-   СНЕГ (два слоя, разная скорость)
-   Не нравится — просто удали body::before, body::after и @keyframes
+   СНЕГ — один лёгкий слой. Надоел? Удали body::after и @keyframes
    ============================================================ */
 
-body::before,
 body::after {
 	content: "";
 	position: fixed;
@@ -73,40 +62,21 @@ body::after {
 	pointer-events: none;
 	z-index: 0;
 	background-repeat: repeat;
-}
-
-body::before {
 	background-image:
-		radial-gradient(circle at 14% 22%, rgba(255, 255, 255, 0.95) 0 1.7px, transparent 2.8px),
-		radial-gradient(circle at 63% 48%, rgba(255, 255, 255, 0.8) 0 1.2px, transparent 2.2px),
-		radial-gradient(circle at 86% 79%, rgba(255, 255, 255, 0.9) 0 2.1px, transparent 3.2px);
-	background-size: 230px 230px, 290px 290px, 370px 370px;
-	animation: dawn-snow-slow 26s linear infinite;
+		radial-gradient(circle at 14% 22%, rgba(255, 255, 255, 0.85) 0 1.6px, transparent 2.7px),
+		radial-gradient(circle at 63% 48%, rgba(255, 255, 255, 0.65) 0 1.1px, transparent 2.1px),
+		radial-gradient(circle at 86% 79%, rgba(255, 255, 255, 0.8) 0 2px, transparent 3.1px),
+		radial-gradient(circle at 34% 88%, rgba(255, 255, 255, 0.6) 0 1px, transparent 2px);
+	background-size: 230px 230px, 290px 290px, 370px 370px, 180px 180px;
+	animation: dawn-snow 22s linear infinite;
 }
 
-body::after {
-	background-image:
-		radial-gradient(circle at 32% 66%, rgba(255, 255, 255, 0.7) 0 1px, transparent 2px),
-		radial-gradient(circle at 74% 12%, rgba(255, 255, 255, 0.75) 0 1.4px, transparent 2.4px),
-		radial-gradient(circle at 8% 88%, rgba(255, 255, 255, 0.65) 0 1.1px, transparent 2.1px);
-	background-size: 180px 180px, 340px 340px, 260px 260px;
-	animation: dawn-snow-fast 15s linear infinite;
-}
-
-@keyframes dawn-snow-slow {
-	to { background-position: 0 230px, 0 290px, 0 370px; }
-}
-
-@keyframes dawn-snow-fast {
-	to { background-position: 0 180px, 0 340px, 0 260px; }
+@keyframes dawn-snow {
+	to { background-position: 0 230px, 0 290px, 0 370px, 0 180px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-	body::before,
-	body::after {
-		animation: none;
-		opacity: 0.5;
-	}
+	body::after { animation: none; opacity: 0.45; }
 }
 
 /* Основа */
@@ -114,7 +84,7 @@ body::after {
 .container.main {
 	position: relative;
 	z-index: 2;
-	background: rgba(253, 245, 238, 0.32);
+	background: rgba(253, 245, 238, 0.42);
 	border: 0 solid #e3c3cf;
 	box-shadow: none;
 	border-radius: 8px;
@@ -178,6 +148,54 @@ ul.toplinks a:hover {
 	color: #b2587d !important;
 	box-shadow: none !important;
 	transform: scale(1.15);
+}
+
+/* ============================================================
+   ЛОГОТИП — рассветное солнце, нарисованное в CSS: не пикселит
+   и всегда попадает в палитру. Хочешь картинку вместо него —
+   раскомментируй строку content у .navbar-brand img
+   и удали блок .navbar-brand a::after.
+   ============================================================ */
+
+.navbar-brand.visible-lg.visible-md,
+.navbar-brand.visible-xs.visible-sm,
+div.container.main > div:nth-child(1) > nav > div.navbar-header > a {
+	position: relative;
+	display: inline-block;
+	line-height: 1;
+}
+
+.navbar-brand img,
+div.container.main > div:nth-child(1) > nav > div.navbar-header > a > img {
+	display: none !important;
+}
+
+.navbar-brand a::after,
+.navbar-brand::after,
+div.container.main > div:nth-child(1) > nav > div.navbar-header > a::after {
+	content: "";
+	display: block;
+	width: 40px;
+	height: 40px;
+	border-radius: 50%;
+	background: radial-gradient(circle at 50% 42%, #fffdf6 0%, #ffecc8 32%, #f3cf94 62%, #e0a3b8 100%);
+	box-shadow:
+		0 0 10px rgba(255, 236, 200, 0.95),
+		0 0 24px rgba(231, 196, 141, 0.65),
+		0 0 44px rgba(224, 163, 184, 0.35);
+	animation: dawn-sun 5.5s ease-in-out infinite alternate;
+	transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.navbar-brand a:hover::after,
+.navbar-brand:hover::after,
+div.container.main > div:nth-child(1) > nav > div.navbar-header > a:hover::after {
+	transform: scale(1.12);
+}
+
+@keyframes dawn-sun {
+	0%   { box-shadow: 0 0 8px rgba(255, 236, 200, 0.8), 0 0 20px rgba(231, 196, 141, 0.5), 0 0 36px rgba(224, 163, 184, 0.25); }
+	100% { box-shadow: 0 0 14px rgba(255, 236, 200, 1), 0 0 30px rgba(231, 196, 141, 0.8), 0 0 54px rgba(224, 163, 184, 0.45); }
 }
 
 /* Home Den */
@@ -300,7 +318,7 @@ h1 {
 	position: relative;
 }
 
-/* Тонкая золотая линия под именем — убери блок, если не нравится */
+/* Тонкая золотая линия под именем */
 h1::after {
 	content: "";
 	display: block;
@@ -425,7 +443,7 @@ button#label_currentChannel {
 /* LION INFO TABLE (Level, Stats, Territory Count, Etc.) */
 
 .table {
-	background: rgba(253, 245, 240, 0.84) !important;
+	background: rgba(253, 245, 240, 0.93) !important;
 	box-shadow: 0 4px 16px rgba(181, 140, 160, 0.2) !important;
 	border: 1px solid rgba(214, 166, 182, 0.45) !important;
 	color: #59404c !important;
@@ -451,7 +469,7 @@ button#label_currentChannel {
 	width: 100%;
 	height: 100%;
 	opacity: 22%;
-	background-image: url('https://wallpapershome.com/images/pages/pic_h/26273.jpg') !important;
+	background-image: url('https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Pastel_Dawn_-_Flickr_-_bzaleski873.jpg/960px-Pastel_Dawn_-_Flickr_-_bzaleski873.jpg') !important;
 	background-size: cover;
 	background-repeat: no-repeat;
 	background-position: center;
@@ -483,7 +501,7 @@ td.bottom a {
 	text-align: center !important;
 }
 
-/* Держим ячейки над фоновой картинкой льва, чтобы текст не серел */
+/* Держим ячейки над фоновой картинкой, чтобы текст не серел */
 #about .top,
 #about .bottom,
 #about th,
@@ -496,7 +514,7 @@ td.bottom a {
 /* Color behind "Level, Stats, Branch, Territory" etc. */
 
 .inner-table .left {
-	background: rgba(246, 226, 232, 0.9) !important;
+	background: rgba(246, 226, 232, 0.95) !important;
 	color: #5d3c4b;
 	text-shadow: 0 1px 2px rgba(255, 255, 255, 0.7) !important;
 	border-radius: 6px !important;
@@ -515,7 +533,7 @@ td.bottom a {
 /* Color behind the number of all of the things above */
 
 .inner-table .right {
-	background: rgba(248, 234, 226, 0.9);
+	background: rgba(248, 234, 226, 0.95);
 	border-radius: 6px !important;
 	box-shadow: 0 1px 3px rgba(181, 140, 160, 0.2) !important;
 	color: #59404c;
@@ -523,7 +541,7 @@ td.bottom a {
 }
 
 td.right {
-	background: rgba(248, 234, 226, 0.9) !important;
+	background: rgba(248, 234, 226, 0.95) !important;
 	border-radius: 6px !important;
 	box-shadow: 0 1px 3px rgba(181, 140, 160, 0.2) !important;
 	color: #59404c;
@@ -568,20 +586,85 @@ div.left {
 	box-shadow: 0 2px 8px rgba(181, 140, 160, 0.18);
 }
 
-/* ---- Баннеры разделов (одна картинка на все) ---- */
+/* ============================================================
+   КЕЙВЫ — три разные картинки: активный / пустой / моунды
+   ============================================================ */
+
+/* Активный кейв (с львами) — туманный рассвет */
+img[src$="cavedefault.jpg"],
+img[src$="cavedefault.png"] {
+	content: url("https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Pastel_Dawn_-_Flickr_-_bzaleski873.jpg/960px-Pastel_Dawn_-_Flickr_-_bzaleski873.jpg") !important;
+	width: 240px;
+	height: 120px;
+	object-fit: cover;
+	opacity: 75%;
+	transition: opacity 0.3s ease, transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+	display: inline-block;
+	border-radius: 6px;
+}
+
+img[src$="cavedefault.jpg"]:hover,
+img[src$="cavedefault.png"]:hover {
+	opacity: 100%;
+	transform: scale(1.05);
+}
+
+/* Пустой кейв — тихий туман, ничего не происходит */
+img[src$="caveunused.jpg"],
+img[src$="caveunused.png"] {
+	content: url("https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Misty_morning_%2830927488523%29.jpg/960px-Misty_morning_%2830927488523%29.jpg") !important;
+	width: 240px;
+	height: 120px;
+	object-fit: cover;
+	opacity: 55%;
+	display: inline-block;
+	border-radius: 6px;
+	filter: saturate(0.85);
+}
+
+img[src$="caveunused.jpg"]:hover,
+img[src$="caveunused.png"]:hover {
+	opacity: 80%;
+}
+
+/* Моунды — тёплый песок */
+img[src$="beetlemound.png"],
+img[src$="beetleunsorted.png"],
+img[src$="addbeetlemound.jpg"],
+img[src$="addbeetlemound.png"] {
+	content: url("https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Sand_Ripples_%2871729758%29.jpg/960px-Sand_Ripples_%2871729758%29.jpg") !important;
+	width: 200px;
+	height: 80px;
+	object-fit: cover;
+	opacity: 75%;
+	transition: opacity 0.3s ease, transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+	display: inline-block;
+	border-radius: 6px;
+}
+
+img[src$="beetlemound.png"]:hover,
+img[src$="beetleunsorted.png"]:hover,
+img[src$="addbeetlemound.jpg"]:hover,
+img[src$="addbeetlemound.png"]:hover {
+	opacity: 100%;
+	transform: scale(1.05);
+}
+
+/* Баннеры разделов в ден-таблице */
 
 img[src$="ancestors.png"],
 img[src$="den_ancestorsfem.png"],
 img[src$="den_achievements.png"],
 img[src$="den_showcase.png"],
 img[src$="den_beetlebook.png"] {
-	content: url('https://i.imgur.com/ud3pALW.jpeg') !important;
+	content: url('https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Pastel_Dawn_-_Flickr_-_bzaleski873.jpg/960px-Pastel_Dawn_-_Flickr_-_bzaleski873.jpg') !important;
 	width: 275px;
 	height: 50px;
 	object-fit: cover;
-	opacity: 65%;
+	opacity: 70%;
 	transition: opacity 0.3s ease, transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
 	display: inline-block;
+	border-radius: 6px;
 }
 
 img[src$="ancestors.png"]:hover,
@@ -593,10 +676,32 @@ img[src$="den_beetlebook.png"]:hover {
 	transform: scale(1.05);
 }
 
+/* Баннеры страницы кейвов */
+
+img[src$="unsortedlionsbanner.png"],
+img[src$="nestingbanner.png"],
+img[src$="overviewbanner.png"] {
+	content: url('https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Misty_morning_%2830927488523%29.jpg/960px-Misty_morning_%2830927488523%29.jpg') !important;
+	width: 260px;
+	height: 60px;
+	object-fit: cover;
+	opacity: 80%;
+	transition: opacity 0.3s ease, transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+	display: inline-block;
+	border-radius: 6px;
+}
+
+img[src$="unsortedlionsbanner.png"]:hover,
+img[src$="nestingbanner.png"]:hover,
+img[src$="overviewbanner.png"]:hover {
+	opacity: 100%;
+	transform: scale(1.05);
+}
+
 /* Block of color behind "Territory Description, Player Name, Avatar URL" etc. */
 
 .table .left {
-	background: rgba(248, 232, 238, 0.9) !important;
+	background: rgba(248, 232, 238, 0.95) !important;
 	box-shadow: 0 1px 3px rgba(181, 140, 160, 0.2) !important;
 	border: 1px solid rgba(214, 166, 182, 0.5) !important;
 	border-radius: 6px;
@@ -866,17 +971,101 @@ a:hover {
 	background: #c290a7;
 }
 
-/* LION AND USER AVATAR OPACITY */
+/* ============================================================
+   АВАТАР — эффект как у анимированных рамок Steam:
+   вращающееся розово-золотое кольцо + мягкое дыхание свечения.
+   Саму картинку аватара меняют в настройках профиля, не в CSS.
+   ============================================================ */
 
-div#lion_image {
-	opacity: 85%;
-	transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.3s ease;
-	display: inline-block;
+.lion-image-block[data-image-type="headshot"],
+.lion-image-block[data-image-type="fullbody"],
+div#lion_image,
+.player-avatar,
+img[src*="/avatars/"] {
+	border-radius: 50% !important;
 }
 
-div#lion_image:hover {
-	opacity: 100%;
-	transform: scale(1.05);
+.lion-image-block[data-image-type="headshot"] {
+	position: relative;
+	display: inline-block;
+	border-radius: 50%;
+	overflow: hidden;
+	-webkit-clip-path: circle(50% at 50% 50%);
+	clip-path: circle(50% at 50% 50%);
+	box-shadow:
+		0 0 14px rgba(231, 196, 141, 0.55),
+		0 0 30px rgba(224, 163, 184, 0.3);
+	animation: dawn-avatar-glow 4s ease-in-out infinite alternate;
+}
+
+.lion-image-block[data-image-type="headshot"] img {
+	border: 0;
+	outline: 0;
+	box-shadow: none;
+	vertical-align: middle;
+}
+
+/* вращающееся кольцо */
+.lion-image-block[data-image-type="headshot"]::after {
+	content: "";
+	position: absolute;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	left: 0;
+	border-radius: 50%;
+	padding: 4px;
+	pointer-events: none;
+	z-index: 9999;
+	background: conic-gradient(from 0deg,
+		#f7d9e3 0deg,
+		#e7c48d 80deg,
+		#fff4d9 140deg,
+		#cbb6dc 220deg,
+		#f2bcd0 300deg,
+		#f7d9e3 360deg);
+	-webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+	-webkit-mask-composite: xor;
+	mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+	mask-composite: exclude;
+	animation: dawn-avatar-spin 6s linear infinite;
+}
+
+/* блик по кругу */
+.lion-image-block[data-image-type="headshot"]::before {
+	content: "";
+	position: absolute;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	left: 0;
+	border-radius: 50%;
+	pointer-events: none;
+	z-index: 9998;
+	background: linear-gradient(140deg, rgba(255, 255, 255, 0.45) 0%, rgba(255, 255, 255, 0) 45%);
+	animation: dawn-avatar-shine 5s ease-in-out infinite alternate;
+}
+
+@keyframes dawn-avatar-spin {
+	to { transform: rotate(1turn); }
+}
+
+@keyframes dawn-avatar-glow {
+	0%   { box-shadow: 0 0 10px rgba(231, 196, 141, 0.4), 0 0 22px rgba(224, 163, 184, 0.2); }
+	100% { box-shadow: 0 0 18px rgba(231, 196, 141, 0.8), 0 0 40px rgba(224, 163, 184, 0.45); }
+}
+
+@keyframes dawn-avatar-shine {
+	0%   { opacity: 0.35; }
+	100% { opacity: 0.75; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.lion-image-block[data-image-type="headshot"],
+	.lion-image-block[data-image-type="headshot"]::after,
+	.lion-image-block[data-image-type="headshot"]::before {
+		animation: none;
+	}
 }
 
 /* Только картинка тега игрока в правой ячейке */
@@ -897,48 +1086,6 @@ td.right > img[src^="https://static.lioden.com/images/tags/0/0/"]:hover {
 	opacity: 1;
 }
 
-/* CIRCULAR LION AND USER AVATAR */
-
-.lion-image-block[data-image-type="headshot"] {
-	position: relative;
-	display: inline-block;
-	border-radius: 50%;
-	overflow: hidden;
-	-webkit-clip-path: circle(50% at 50% 50%);
-	clip-path: circle(50% at 50% 50%);
-}
-
-.lion-image-block[data-image-type="headshot"] img {
-	border: 0;
-	outline: 0;
-	box-shadow: none;
-	vertical-align: middle;
-}
-
-.lion-image-block[data-image-type="headshot"]::after {
-	content: "";
-	position: absolute;
-	inset: 0;
-	margin: 0;
-	pointer-events: none;
-	z-index: 9999;
-	background-image: url("https://raw.githubusercontent.com/SuRuYong/lioden-css/refs/heads/main/6b555763a9ff0815cff7d45480f03ff4d1ca4ab3.png?raw=true");
-	background-repeat: no-repeat;
-	background-position: center;
-	background-size: 120% 120%;
-	transform: scale(1);
-}
-
-.lion-image-block[data-image-type="headshot"]::before {
-	content: "";
-	position: absolute;
-	inset: 0;
-	border-radius: 50%;
-	pointer-events: none;
-	z-index: 9998;
-	background: transparent;
-}
-
 table#player img {
 	border-radius: 100% !important;
 	overflow: hidden;
@@ -956,100 +1103,22 @@ table#player img {
 	opacity: 100%;
 }
 
-/* LIODEN LOGO REPLACER */
+/* ============================================================
+   КУРСОР — розовая звезда (cursors-4u, sym172.png, 32x32)
+   ============================================================ */
 
-div.container.main > div:nth-child(1) > nav > div.navbar-header > a > img {
-	content: url('https://i.postimg.cc/P55ZzGH6/beautiful-glowing-gray-full-moon-(1).png');
+* {
+	cursor: url('https://cur.cursors-4u.net/symbols/sym-2/sym172.png'), auto !important;
 }
 
-.navbar-brand.visible-lg.visible-md img {
-	opacity: 0.85;
-	transition: transform 0.6s ease, opacity 0.4s ease;
-	display: block;
-	transform: scale(1);
-}
-
-.navbar-brand.visible-lg.visible-md:hover img {
-	opacity: 1;
-	transform: scale(1.15);
-	transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.4s ease;
-}
-
-/* CAVE */
-
-img[src$="unsortedlionsbanner.png"],
-img[src$="nestingbanner.png"],
-img[src$="overviewbanner.png"] {
-	content: url('https://i.imgur.com/ud3pALW.jpeg') !important;
-	width: 260px;
-	height: 60px;
-	object-fit: cover;
-	opacity: 65%;
-	transition: opacity 0.3s ease, transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
-	display: inline-block;
-}
-
-img[src$="unsortedlionsbanner.png"]:hover,
-img[src$="nestingbanner.png"]:hover,
-img[src$="overviewbanner.png"]:hover {
-	opacity: 100%;
-	transform: scale(1.05);
-}
-
-/* Other caves */
-
-img[src$="cavedefault.jpg"] {
-	content: url("https://i.imgur.com/ud3pALW.jpeg") !important;
-	width: 240px;
-	height: 120px;
-	object-fit: cover;
-	opacity: 65%;
-	transition: opacity 0.3s ease, transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
-	display: inline-block;
-}
-
-img[src$="cavedefault.jpg"]:hover {
-	opacity: 100%;
-	transform: scale(1.05);
-}
-
-/* Неиспользованные кейвы */
-
-img[src$="caveunused.jpg"] {
-	content: url("https://i.imgur.com/hpmeNES.jpeg") !important;
-	width: 240px;
-	height: 120px;
-	object-fit: cover;
-	opacity: 60%;
-}
-
-/* Жуки */
-
-img[src$="beetleunsorted.png"],
-img[src$="beetlemound.png"] {
-	content: url("https://i.imgur.com/h5o3sJr.jpeg") !important;
-	width: 180px;
-	height: 80px;
-	object-fit: cover;
-	opacity: 65%;
-	transition: opacity 0.3s ease, transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
-	display: inline-block;
-}
-
-img[src$="beetleunsorted.png"]:hover,
-img[src$="beetlemound.png"]:hover {
-	opacity: 100%;
-	transform: scale(1.05);
-}
-
-/* Пустые жуки */
-
-img[src$="addbeetlemound.jpg"] {
-	content: url("https://i.imgur.com/hpmeNES.jpeg") !important;
-	width: 240px;
-	height: 120px;
-	object-fit: cover;
-	opacity: 60%;
+a,
+a:hover,
+button,
+input[type="button"],
+input[type="submit"],
+.navbar li a,
+div#lion_image {
+	cursor: url('https://cur.cursors-4u.net/symbols/sym-2/sym172.png'), pointer !important;
 }
 
 /* MAKES BOXES/DESCRIPTION SHOW ON MOBILE */
@@ -1066,9 +1135,6 @@ img[src$="addbeetlemound.jpg"] {
 	}
 }
 
-/* Курсор */
-/* Start https://www.cursors-4u.com */ * { cursor: url(https://cur.cursors-4u.net/nature/nat-6/nat598.cur), auto !important; } /* End https://www.cursors-4u.com */
-
 /* ============================================================
    Codes made by Pandora #144118
    Codes may be edited, used in commissions or for personal use
@@ -1078,7 +1144,7 @@ img[src$="addbeetlemound.jpg"] {
 /* Custom featured lion cave background */
 
 .lionImage>div>img:first-child {
-	content: url('https://img.screencaps.us/200/1-spirited-awaybr/full/spirited-awaybr-disneyscreencaps.com-2242.jpg');
+	content: url('https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Pastel_Dawn_-_Flickr_-_bzaleski873.jpg/960px-Pastel_Dawn_-_Flickr_-_bzaleski873.jpg');
 	max-width: 640px !important;
 	height: 500px !important;
 	opacity: 80%;
